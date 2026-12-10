@@ -7,7 +7,7 @@
 
 ## [금융공학] 개념
 
-| 번호 | 글 | 자료 | 미리보기 |
+| 번호 | 블로그 글 | 자료 | 미리보기 |
 |---|---|---|---|
 | 1 | [금융공학 서론](https://blog.naver.com/jungchan0122/224379563804) | 없음 |  |
 | 2 | [이자율 기초 이론](https://blog.naver.com/jungchan0122/224379782172) | [노트북, 그림](금융공학/02_이자율기초) | <img src="금융공학/02_이자율기초/그림/fig01.png" width="180"> |
@@ -26,7 +26,7 @@
 
 ## [퀀트] 실습
 
-| 번호 | 글 | 코드 |
+| 번호 | 블로그 글 | 코드 |
 |---|---|---|
 | 1 | [한국 시장의 고유한 가치효과](https://blog.naver.com/jungchan0122/224463178112) | [korea_valuefactor](https://github.com/jeongchan0122/korea_valuefactor) |
 | 2 | [모멘텀 붕괴, 미리 알고 피할 수 있을까?](https://blog.naver.com/jungchan0122/224471877257) | [korea_MOM_crashes](https://github.com/jeongchan0122/korea_MOM_crashes) |
