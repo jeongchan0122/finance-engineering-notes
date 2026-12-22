@@ -44,6 +44,8 @@
 | 7 | [사업보고서가 바뀌면 주가가 빠질까? : 한국판 Lazy Prices](https://blog.naver.com/jungchan0122/224503989676) | [korea_qualitative_factors](https://github.com/jeongchan0122/korea_qualitative_factors) |
 | 8 | [브랜드 검색량이 튀면 주가가 움직일까? : 검색 관심 팩터](https://blog.naver.com/jungchan0122/224503989929) | [korea_qualitative_factors](https://github.com/jeongchan0122/korea_qualitative_factors) |
 | 9 | [텍스트로 찾은 경쟁사, 그리고 멀티팩터 : 글로 가치 팩터 다듬기](https://blog.naver.com/jungchan0122/224503990119) | [korea_qualitative_factors](https://github.com/jeongchan0122/korea_qualitative_factors) |
+| 10 | [스테이블코인에 돈이 들어오면 미국 금리가 내려갈까? : BIS 논문 재현과 실시간 거래](https://blog.naver.com/jungchan0122/224526504248) | [stablecoin-tbill_relation](https://github.com/jeongchan0122/stablecoin-tbill_relation) |
+| 11 | [스테이블코인 법이 통과되면 누가 웃을까? : GENIUS Act 사건 연구](https://blog.naver.com/jungchan0122/224526505211) | [stablecoin-tbill_relation](https://github.com/jeongchan0122/stablecoin-tbill_relation) |
 
 ## 노트북 실행
 
