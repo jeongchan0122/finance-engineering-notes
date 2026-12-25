@@ -46,7 +46,7 @@
 | 9 | [텍스트로 찾은 경쟁사, 그리고 멀티팩터 : 글로 가치 팩터 다듬기](https://blog.naver.com/jungchan0122/224503990119) | [korea_qualitative_factors](https://github.com/jeongchan0122/korea_qualitative_factors) |
 | 10 | [스테이블코인에 돈이 들어오면 미국 금리가 내려갈까? : BIS 논문 재현과 실시간 거래](https://blog.naver.com/jungchan0122/224526504248) | [stablecoin-tbill_relation](https://github.com/jeongchan0122/stablecoin-tbill_relation) |
 | 11 | [스테이블코인 법이 통과되면 누가 웃을까? : GENIUS Act 사건 연구](https://blog.naver.com/jungchan0122/224526505211) | [stablecoin-tbill_relation](https://github.com/jeongchan0122/stablecoin-tbill_relation) |
-| 부록 | [IoT 데이터로 투자할 수 있을까? : 정성적 팩터 시리즈를 마치고 다시 읽은 보고서](https://blog.naver.com/jungchan0122/224530425397) | 없음 (수업 보고서 정리) |
+| 부록 | [IoT 데이터로 투자할 수 있을까? : 정성적 팩터 시리즈를 마치고 다시 읽은 보고서](https://blog.naver.com/jungchan0122/224530425397) | [부록_IoT_보고서](퀀트/부록_IoT_보고서) (보고서 PDF) |
 
 ## 노트북 실행
 
